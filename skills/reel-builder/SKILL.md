@@ -47,12 +47,14 @@ Then give me: the final hook (3 options), the full VO script as one paragraph, a
 
 **Pairs with:** [reel-analyzer](../reel-analyzer/SKILL.md) (what to model) →
 [viral-hook-writer](../viral-hook-writer/SKILL.md) (the opener) → this (the full build) →
+[scene-imagery](../scene-imagery/SKILL.md) (a generated, checked visual for every beat) →
 [caption-and-hashtags](../caption-and-hashtags/SKILL.md) (the post).
 
 ## Rendering the reel — the video engine (make it, not just script it)
 
 Scripting is half the job; this is how you turn the build table into a real, cinematic reel that
-actually gets watched. Use a **hybrid engine**, matched to the tier:
+actually gets watched. Use a **hybrid engine**, matched to the tier. For per-beat stills, stock and short AI clips (about $1 a
+reel), run [scene-imagery](../scene-imagery/SKILL.md) first:
 
 - **Character-acting / cinematic beats → Seedance (image-to-video).** Seedance runs on **Runway** via
   the RunwayML SDK with `model: "seedance2"` (portrait `720:1280` for a 9:16 reel, ~5s per clip).

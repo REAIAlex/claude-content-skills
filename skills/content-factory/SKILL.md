@@ -36,7 +36,7 @@ drives the entire pipeline.
 2. FIND+STUDY  Apify ............... tear a proven reel down frame-by-frame + transcript
 3. HOOK        viral-hook-writer .... 10 scroll-stopping hooks for the first 1–3s, ranked
 4. SCRIPT      reel-scripter ........ tight 30–45s ORIGINAL script — your words, the proven structure
-5. BUILD+RENDER reel-builder + Remotion (+ Seedance via Runway) ... the REAL rendered mp4
+5. BUILD+RENDER reel-builder + scene-imagery + Remotion ... the REAL rendered mp4, a visual for every beat
 6. CAPTION     caption-and-hashtags . caption + tiered hashtags + a first comment built for saves
 7. POST        Composio ............ actually publishes to your Instagram (after your OK)
 8. LEADS       Composio ............ keyword rule LIVE — every comment → public reply + DM, 24/7
@@ -93,7 +93,8 @@ PIPELINE
 3) Fill the boxes in the virality skill from MY real facts (who exactly, their pain, more pain, what others get wrong,
    why me, real proof, what I do, the feeling, one action). Leave out a box with no real fact; never invent a number.
    Then reel-scripter: a 30–45s ORIGINAL script in MY voice on that structure (never a copy).
-4) reel-builder + Remotion (+ Seedance via Runway): actually RENDER the reel → a real mp4 with the on-screen
+4) reel-builder + scene-imagery + Remotion: generate a checked visual for every beat (cheapest tier first), then
+   actually RENDER the reel → a real mp4 with the on-screen
    comment-CTA card. Show me the beat table + the rendered reel.
 5) caption-and-hashtags: caption + tiered hashtags + first comment, with my CTA keyword.
 6) POST: pause for my OK, then Composio actually publishes to my IG. If I say wait, just stage it.
