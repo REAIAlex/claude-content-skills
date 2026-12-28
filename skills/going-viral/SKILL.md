@@ -60,6 +60,8 @@ the *sender* look smart/early/right. High-arousal beats positive: awe, anger, FO
 - **Show, don't tell — every line gets a visual.** Never a plain text card for a how/demo line.
 - **Nothing static.** Every element keeps a low-amplitude idle motion the whole time. A frozen frame is
   where people scroll.
+- **Pay something small right after the hook.** Hold back the biggest payoff, not every payoff: one useful
+  or surprising thing by ~5s, then a new one every few seconds, with the best saved for last.
 - **Re-hook at the dips** (~4s / 9s / 15s) with a micro-loop: "but here's the part nobody tells you…",
   "and it gets better…", "wait for the last one."
 - **Keep it short + re-watchable.** The reel teases; the caption delivers. A tight loop drives replays,

@@ -41,6 +41,8 @@ Structure:
 3. VALUE (8-30s) — 3 fast, concrete beats. Show, don't lecture.
 4. PAYOFF + CTA (last 5s) — the takeaway + one specific action.
 
+PROMISE CHECK: list everything the hook promises, then point to the line that delivers each one. Cut or fix any promise with no line.
+
 Output a two-column script: [SPOKEN line] | [ON-SCREEN text]. Keep spoken lines to ~140 words total. Add a 1-line B-roll/visual suggestion per beat. End with 2 alternate CTAs.
 ```
 

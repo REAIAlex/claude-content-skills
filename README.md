@@ -43,15 +43,16 @@ The set referenced from [30 Claude skills to run your Instagram page](https://ww
 
 - [AI Brain](skills/ai-brain/SKILL.md) — permanent memory of your voice, audience and past hits.
 
-**Study — learn what is working (5)**
+**Study — learn what is working (6)**
 
 - [Reel Analyzer](skills/reel-analyzer/SKILL.md) — any viral reel, torn down frame by frame.
+- [Topic Validator](skills/topic-validator/SKILL.md) — is this idea worth filming, before you write a hook or edit a frame.
 - [Trend Spotter](skills/trend-spotter/SKILL.md) — what is breaking in your niche, and whether it suits you.
 - [Competitor Teardown](skills/competitor-teardown/SKILL.md) — the pattern behind a rival's best posts.
 - [Comment Mining](skills/comment-mining/SKILL.md) — your audience already told you what to make.
 - [Content Audit](skills/content-audit/SKILL.md) — what to double down on, and what to stop.
 
-**Create — idea to finished reel (12)**
+**Create — idea to finished reel (14)**
 
 - [Virality](skills/virality/SKILL.md) — what our 100K+ winners and our flops did in the first 3 seconds, and the checklist every hook must pass.
 - [Humanizer](skills/humanizer/SKILL.md) — strip the AI tells from every script and caption before it goes out.
@@ -65,6 +66,7 @@ The set referenced from [30 Claude skills to run your Instagram page](https://ww
 - [Cover & Thumbnail Brief](skills/cover-thumbnail-brief/SKILL.md) — the frame that stops the scroll on the grid.
 - [On-Screen Text Writer](skills/on-screen-text-writer/SKILL.md) — for the 80% watching on mute.
 - [B-Roll & Shot List](skills/b-roll-shot-list/SKILL.md) — everything to film, in shooting order.
+- [Scene Imagery](skills/scene-imagery/SKILL.md) — a generated, checked visual for every beat, about $1 a reel.
 - [UGC Creator Brief](skills/ugc-creator-brief/SKILL.md) — a brief a creator can actually shoot.
 
 **Distribute & convert — publish and turn views into leads (8)**
@@ -97,6 +99,7 @@ This is exactly how the page gets made — **idea → leads**, then 3× a day. [
   1. FIND a proven viral reel in your niche  (model the FORMAT, never the words)     │
   2. STUDY it ............ reel-analyzer ...... frame-by-frame + transcript → hook, beats, pacing
      STRATEGY ........... going-viral ....... pick the goal (save/share/follow/lead) → emotion → hook angle
+     GATE ................ topic-validator ... proven demand + weak competition + right viewer, or rework it
   3. HOOK ................ viral-hook-writer .. 10 hooks for the first 1–3s, ranked
   4. SCRIPT .............. reel-scripter ...... 30–45s ORIGINAL script in your voice
   5. BUILD ............... reel-builder ....... finished reel: beat-by-beat + on-screen text + scene/visual
