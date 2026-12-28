@@ -34,6 +34,7 @@ drives the entire pipeline.
                                       (post + DM), and make sure Remotion is available (render). Ask if missing.
 1. MEMORY      ai-brain ............. recall your voice + past winners (so it sounds like YOU)
 2. FIND+STUDY  Apify ............... tear a proven reel down frame-by-frame + transcript
+   GATE        topic-validator ..... worth filming? proven demand, weak competition, right viewer (else rework)
 3. HOOK        viral-hook-writer .... 10 scroll-stopping hooks for the first 1–3s, ranked
 4. SCRIPT      reel-scripter ........ tight 30–45s ORIGINAL script — your words, the proven structure
 5. BUILD+RENDER reel-builder + scene-imagery + Remotion ... the REAL rendered mp4, a visual for every beat
@@ -89,6 +90,8 @@ PIPELINE
    through Apify, then Composio/Instagram — and wait; never search for or reuse a key. Only continue once connected.
 0.5) ai-brain: recall my voice + past winners (if connected).
 1) FIND+STUDY: use Apify to tear down the model URL (or your suggested pick) → hook, beats, pacing, visuals.
+1.5) topic-validator: run the five-check gate on the topic. FILM IT or TEST IT continues; REWORK IT gets a new
+   angle first; DROP IT stops and offers me a better topic. Mark demand UNKNOWN if you can't see real numbers.
 2) viral-hook-writer: 10 hooks, ranked; I'll pick one (or you pick the strongest).
 3) Fill the boxes in the virality skill from MY real facts (who exactly, their pain, more pain, what others get wrong,
    why me, real proof, what I do, the feeling, one action). Leave out a box with no real fact; never invent a number.
